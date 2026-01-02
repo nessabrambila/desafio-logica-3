@@ -24,7 +24,7 @@ class Heroi {
 
 
 const heroi1 = new Heroi("Gandalf", 100, "Mago");
-heroi1.atacar(); // O Mago atacou usando magia
+heroi1.atacar(); 
 
 const heroi2 = new Heroi("Ryu", 30, "Guerreiro");
-heroi2.atacar(); // O Guerreiro atacou usando espada
+heroi2.atacar(); 
